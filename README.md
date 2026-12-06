@@ -35,4 +35,4 @@
         printf("The given array is a palindrome");
     }
     return(0);
-}
+    }
